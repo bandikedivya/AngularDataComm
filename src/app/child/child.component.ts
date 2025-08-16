@@ -14,7 +14,7 @@ export class ChildComponent {
 
   //@Output('locationemitter') LocationEmittor = new EventEmitter();  //without value
   @Output('locationemitter') LocationEmittor = new EventEmitter<string>(); //<any> when we don't know specific datatype.
-  @Output('salaryemitter') SalaryEmittor = new EventEmitter<any>(); //<any> when we don't know specific datatype.
+  //@Output('salaryemitter') SalaryEmittor = new EventEmitter<any>(); //<any> when we don't know specific datatype.
 
   //Location = "Banglore";
 
